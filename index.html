@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sabores Lo Nuestro</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(180deg,#fff1dc,#ffe0b2);
+}
+
+header{
+    background-image: url("banner.jpeg");
+    background-size: cover;
+    background-position: center;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:48px;
+    margin:0;
+    text-shadow: 2px 2px 6px #000;
+}
+
+header{
+    background-image: url("banner_restaurante.jpeg");
+    background-size: cover;  
+    background-position: center; 
+    color:white;
+    text-align:center;
+    padding:100px 20px; 
+    position: relative;
+}
+
+
+header::after {
+    content:"";
+    position:absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.35); 
+    z-index:0;
+}
+
+header h1, header p{
+    position: relative; 
+    z-index:1;
+}
+
+header h1{
+    font-size:50px;
+    margin:0;
+    text-shadow:2px 2px 6px #000;
+}
+
+header p{
+    font-size:22px;
+    margin-top:15px;
+    padding:10px 20px;
+    border-radius:10px;
+    background: rgba(0,0,0,0.3);
+    display:inline-block;
+}
+
+section{
+    padding:40px 10%;
+}
+
+.bienvenida{
+    background:#fff8e1;
+    border-radius:18px;
+    box-shadow:0 5px 18px rgba(0,0,0,0.15);
+}
+
+.boton{
+    width:100%;
+    background:#6D2E1A;
+    color:white;
+    border:none;
+    padding:22px;
+    font-size:20px;
+    text-align:left;
+    border-radius:12px;
+    cursor:pointer;
+    margin-top:18px;
+}
+
+.contenido{
+    display:none;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    margin-top:12px;
+}
+
+.contenido img{
+    width:100%;
+    max-width:420px;
+    display:block;
+    margin:25px auto;
+    border-radius:14px;
+}
+
+h2{
+    color:#8B0000;
+    text-align:center;
+    font-size:34px;
+}
+
+h3{
+    color:#5D0000;
+}
+
+footer{
+    background:#4e342e;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:40px;
+}
+.img-restaurante{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:30px auto;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+.menu{
+    background:#6D2E1A;
+    text-align:center;
+    padding:15px 0;
+    position: sticky;
+    top:0;
+    z-index:1000;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    font-weight:bold;
+}
+.menu a:hover{
+    text-decoration:underline;
+}
+</style>
+
+<script>
+function toggle(boton){
+    let contenido = boton.nextElementSibling;
+    contenido.style.display = contenido.style.display === "block" ? "none" : "block";
+}
+</script>
+</head>
+<nav class="menu">
+    <a href="#inicio">Inicio</a>
+    <a href="#platos">Platos</a>
+    <a href="#postres">Postres</a>
+    
+</nav>
+<body>
+
+<header>
+    <h1>Sabores Lo Nuestro</h1>
+    <p>Bienvenidos a nuestra página de gastronomía tradicional ecuatoriana</p>
+</header>
+
+<section class="bienvenida" id="inicio">
+    <h2>Bienvenidos</h2>
+    <p>
+        Bienvenidos a la página web del restaurante <strong>Lo Nuestro</strong>, un espacio digital
+        creado con fines académicos para resaltar la riqueza de la gastronomía tradicional ecuatoriana.
+        Esta página no corresponde a un restaurante real, sino que ha sido desarrollada como parte
+        de un proyecto educativo.
+    </p>
+    <p>
+        Aquí podrás conocer platos típicos y postres tradicionales del Ecuador, detallando
+        cuidadosamente sus ingredientes y el proceso de preparación paso a paso, con el objetivo
+        de preservar y difundir la identidad culinaria del país.
+    </p>
+    <img src="restaurante.jpeg" alt="Imagen del restaurante Lo Nuestro" class="img-restaurante">
+</section>
+
+<section id="platos">
+<h2>🍽️ Platos Típicos</h2>
+
+<button class="boton" onclick="toggle(this)">Enrollado Seco de Pollo</button>
+<div class="contenido">
+<img src="enrollado_seco_pollo.jpeg">
+
+<h3>Ingredientes</h3>
+<p>
+<b>Para el enrollado de pollo:</b><br>
+• 1 pollo entero deshuesado o 4 pechugas grandes abiertas en forma de lámina<br>
+• 2 dientes de ajo machacados<br>
+• 1 cucharadita de comino<br>
+• ½ cucharadita de pimienta<br>
+• Sal al gusto<br>
+• Jugo de 2 limones<br>
+• Hilo de cocina o palillos para amarrar<br><br>
+
+<b>Para el seco:</b><br>
+• 1 cebolla colorada picada finamente<br>
+• 1 cebolla blanca picada finamente<br>
+• 2 tomates maduros licuados<br>
+• 1 pimiento verde picado<br>
+• 1 cucharada de achiote<br>
+• 1 taza de cerveza<br>
+• ½ taza de maní molido<br>
+• 1 taza de caldo de pollo<br>
+• 1 ramo de cilantro picado<br>
+• Aceite al gusto
+</p>
+
+<h3>Preparación</h3>
+<p>
+<b>Preparación del pollo:</b><br><br>
+
+1. Lavar el pollo con agua y limón, escurrir bien y colocarlo sobre una superficie plana.<br><br>
+
+2. Sazonar el pollo con sal, comino, pimienta y ajo machacado por ambos lados.<br><br>
+
+3. Enrollar el pollo cuidadosamente formando un rollo firme y amarrarlo con hilo de cocina para que no se desarme durante la cocción.<br><br>
+
+<b>Preparación del seco:</b><br><br>
+
+4. En una olla grande, calentar un poco de aceite y preparar un refrito con el achiote, la cebolla blanca, la cebolla colorada y el pimiento, cocinando hasta que estén suaves y fragantes.<br><br>
+
+5. Agregar el tomate licuado y cocinar a fuego medio hasta que la salsa espese y cambie de color.<br><br>
+
+6. Colocar el pollo enrollado dentro del refrito y sellarlo por todos los lados para que absorba bien el sabor.<br><br>
+
+7. Añadir la cerveza y dejar hervir por unos minutos para que se evapore el alcohol.<br><br>
+
+8. Incorporar el maní molido y el caldo de pollo, mezclar bien y bajar el fuego.<br><br>
+
+9. Tapar la olla y cocinar a fuego lento durante aproximadamente 45 a 60 minutos, girando el pollo ocasionalmente para que se cocine de manera uniforme.<br><br>
+
+10. Rectificar la sal y agregar el cilantro picado antes de apagar el fuego.<br><br>
+
+11. Retirar el hilo, cortar el enrollado en rodajas y servir acompañado de arroz blanco, maduro frito y ensalada fresca.
+</p>
+</div>
+<button class="boton" onclick="toggle(this)">Seco de Chancho</button>
+<div class="contenido">
+<img src="seco_chancho.jpeg">
+
+<h3>Ingredientes</h3>
+<p>
+• 2 libras de carne de chancho (costilla o pierna en trozos)<br>
+• 1 cebolla colorada picada finamente<br>
+• 1 cebolla blanca picada<br>
+• 4 dientes de ajo machacados<br>
+• 2 tomates maduros licuados<br>
+• 1 pimiento verde picado<br>
+• 1 taza de cerveza o chicha<br>
+• ½ taza de maní molido<br>
+• 2 cucharadas de achiote<br>
+• 1 cucharadita de comino<br>
+• 1 cucharadita de pimienta<br>
+• Sal al gusto<br>
+• ½ taza de cilantro picado<br>
+• Aceite vegetal<br>
+• 2 tazas de caldo o agua
+</p>
+
+<h3>Preparación</h3>
+<p>
+1. Lavar bien la carne de chancho con agua y limón para quitar el olor fuerte.<br><br>
+
+2. Sazonar la carne con sal, comino, pimienta y ajo. Dejar reposar por al menos 30 minutos para que tome sabor.<br><br>
+
+3. En una olla grande, colocar aceite y achiote. Preparar un refrito con la cebolla blanca, cebolla colorada y pimiento hasta que estén bien dorados.<br><br>
+
+4. Agregar el tomate licuado y cocinar a fuego medio hasta que la salsa espese y el aceite se separe.<br><br>
+
+5. Incorporar la carne de chancho y sellarla bien por todos los lados, moviendo constantemente.<br><br>
+
+6. Añadir la cerveza o chicha y dejar hervir por unos minutos para que se evapore el alcohol.<br><br>
+
+7. Agregar el maní molido y el caldo. Mezclar bien para evitar grumos.<br><br>
+
+8. Tapar la olla y cocinar a fuego bajo durante 1 hora aproximadamente, hasta que la carne esté suave y la salsa espesa.<br><br>
+
+9. Rectificar sal y añadir el cilantro picado antes de apagar el fuego.<br><br>
+
+10. Servir caliente acompañado de arroz blanco, maduros fritos y aguacate.
+</p>
+</div>
+
+<button class="boton" onclick="toggle(this)">Seco de Chivo</button>
+<div class="contenido">
+<img src="seco_de_chivo.jpeg">
+
+<h3>Ingredientes</h3>
+<p>
+<b>Para la carne:</b><br>
+• 2 kg de carne de chivo cortada en presas medianas<br>
+• Jugo de 3 limones<br>
+• Sal al gusto<br>
+• 1 cucharadita de comino<br>
+• ½ cucharadita de pimienta<br><br>
+
+<b>Para el seco:</b><br>
+• 2 cucharadas de aceite<br>
+• 1 cucharada de achiote<br>
+• 1 cebolla colorada picada finamente<br>
+• 1 cebolla blanca picada finamente<br>
+• 3 dientes de ajo machacados<br>
+• 2 tomates maduros licuados<br>
+• 1 pimiento verde picado<br>
+• 1 taza de cerveza<br>
+• ½ taza de maní molido<br>
+• 1 ½ tazas de caldo de carne o agua<br>
+• 1 ramo de cilantro picado
+</p>
+
+<h3>Preparación</h3>
+<p>
+<b>Preparación de la carne:</b><br><br>
+
+1. Lavar la carne de chivo con abundante agua y el jugo de limón para retirar el olor fuerte característico.<br><br>
+
+2. Escurrir bien la carne y sazonarla con sal, comino y pimienta, dejándola reposar durante 30 minutos para que absorba los sabores.<br><br>
+
+<b>Preparación del seco:</b><br><br>
+
+3. En una olla grande, calentar el aceite y agregar el achiote.<br><br>
+
+4. Incorporar la cebolla blanca, la cebolla colorada y el ajo, sofriendo hasta que estén dorados y fragantes.<br><br>
+
+5. Añadir el pimiento picado y el tomate licuado, cocinando a fuego medio hasta obtener un refrito espeso y bien concentrado.<br><br>
+
+6. Agregar la carne de chivo al refrito y sellarla por todos los lados para intensificar su sabor.<br><br>
+
+7. Verter la cerveza y dejar hervir durante unos minutos para que se evapore el alcohol.<br><br>
+
+8. Incorporar el maní molido y el caldo, mezclar bien y bajar el fuego.<br><br>
+
+9. Tapar la olla y cocinar a fuego bajo durante aproximadamente 1 hora y 30 minutos, o hasta que la carne esté muy suave y la salsa espesa.<br><br>
+
+10. Durante la cocción, mover ocasionalmente y agregar más caldo si es necesario para evitar que se seque.<br><br>
+
+11. Rectificar la sal y agregar el cilantro picado justo antes de apagar el fuego.<br><br>
+
+12. Servir caliente acompañado de arroz blanco, maduro frito, yuca cocida o tortilla de verde.
+</p>
+</div>
+
+<button class="boton" onclick="toggle(this)">Fritada con Mote Pillo</button>
+<div class="contenido">
+<img src="fritada_mote_pillo.jpeg">
+
+<h3>Ingredientes</h3>
+<p>
+<b>Para la fritada:</b><br>
+• 2 libras de carne de cerdo (costilla, panceta o pierna en trozos medianos)<br>
+• 4 dientes de ajo machacados<br>
+• 1 cucharadita de comino<br>
+• 1 cucharadita de pimienta<br>
+• Sal al gusto<br>
+• 1 cebolla blanca picada finamente<br>
+• 1 cucharada de achiote<br>
+• 2 tazas de agua<br><br>
+
+<b>Para el mote pillo:</b><br>
+• 2 tazas de mote cocido<br>
+• 4 huevos<br>
+• ½ cebolla blanca picada finamente<br>
+• 1 cucharada de achiote<br>
+• 2 cucharadas de aceite o manteca de cerdo<br>
+• Sal al gusto<br>
+• Cilantro picado (opcional)
+</p>
+
+<h3>Preparación</h3>
+<p>
+<b>Preparación de la fritada:</b><br><br>
+
+1. Lavar la carne de cerdo con agua y limón para eliminar impurezas y exceso de olor.<br><br>
+
+2. Colocar la carne en una olla grande junto con el ajo, comino, pimienta, sal, cebolla y el agua.<br><br>
+
+3. Cocinar a fuego medio hasta que el agua se evapore completamente, moviendo de vez en cuando para que no se pegue.<br><br>
+
+4. Cuando el líquido se haya consumido, la carne comenzará a dorarse en su propia grasa. Añadir el achiote y mezclar bien.<br><br>
+
+5. Freír la carne hasta que esté bien dorada por fuera y suave por dentro. Retirar y reservar caliente.<br><br>
+
+<b>Preparación del mote pillo:</b><br><br>
+
+6. En una sartén, calentar el aceite o manteca y preparar un refrito con la cebolla blanca y el achiote hasta que esté transparente.<br><br>
+
+7. Agregar el mote cocido y mezclar bien para que se impregne del refrito.<br><br>
+
+8. Batir ligeramente los huevos con una pizca de sal y añadirlos al mote.<br><br>
+
+9. Cocinar a fuego bajo, moviendo constantemente, hasta que los huevos estén bien cocidos pero jugosos.<br><br>
+
+10. Añadir cilantro picado si se desea y rectificar la sal.<br><br>
+
+11. Servir la fritada acompañada del mote pillo, llapingachos, maduro frito y ensalada fresca.
+</p>
+</div>
+
+<button class="boton" onclick="toggle(this)">Guatita</button>
+<div class="contenido">
+<img src="guatita.jpeg">
+
+<h3>Ingredientes</h3>
+<p>
+<b>Para la guatita:</b><br>
+• 2 kg de mondongo (guatita) limpio y cortado en tiras<br>
+• Jugo de 3 limones<br>
+• 2 litros de agua<br>
+• 1 cucharada de sal<br><br>
+
+<b>Para el refrito:</b><br>
+• 2 cucharadas de aceite<br>
+• 1 cucharada de achiote<br>
+• 1 cebolla blanca picada finamente<br>
+• 1 cebolla colorada picada finamente<br>
+• 3 dientes de ajo machacados<br>
+• 1 pimiento verde picado<br>
+• 2 tomates maduros licuados<br><br>
+
+<b>Para la salsa:</b><br>
+• 1 taza de maní molido<br>
+• 1 ½ tazas de caldo donde se cocinó la guatita<br>
+• 1 cucharadita de comino<br>
+• Pimienta al gusto<br>
+• Sal al gusto<br>
+• 1 ramo de cilantro picado<br><br>
+
+<b>Acompañantes:</b><br>
+• Arroz blanco<br>
+• Papa cocida<br>
+• Ají al gusto
+</p>
+
+<h3>Preparación</h3>
+<p>
+<b>Preparación de la guatita:</b><br><br>
+
+1. Lavar muy bien el mondongo con abundante agua y jugo de limón para eliminar olores fuertes.<br><br>
+
+2. Colocar la guatita en una olla grande con agua y sal, y cocinar durante aproximadamente 1 hora y 30 minutos hasta que esté suave.<br><br>
+
+3. Una vez cocida, retirar la guatita, dejar enfriar ligeramente y cortar en tiras medianas. Reservar el caldo.<br><br>
+
+<b>Preparación del refrito:</b><br><br>
+
+4. En una olla aparte, calentar el aceite junto con el achiote.<br><br>
+
+5. Agregar la cebolla blanca, la cebolla colorada y el ajo, y sofreír hasta que estén dorados y fragantes.<br><br>
+
+6. Incorporar el pimiento picado y el tomate licuado, cocinando hasta que el refrito esté bien concentrado y espeso.<br><br>
+
+<b>Preparación de la salsa:</b><br><br>
+
+7. Añadir el maní molido al refrito, mezclando constantemente para evitar grumos.<br><br>
+
+8. Agregar poco a poco el caldo reservado de la guatita hasta obtener una salsa cremosa.<br><br>
+
+9. Sazonar con comino, pimienta y sal al gusto.<br><br>
+
+<b>Finalización:</b><br><br>
+
+10. Incorporar la guatita cortada a la salsa y mezclar bien.<br><br>
+
+11. Cocinar a fuego bajo durante 20–25 minutos, moviendo ocasionalmente para que no se pegue.<br><br>
+
+12. Rectificar la sal y añadir el cilantro picado antes de apagar el fuego.<br><br>
+
+13. Servir caliente acompañado de arroz blanco, papa cocida y ají al gusto.
+</p>
+</div>
+
+</section>
+
+<section id="postres">
+<h2>🍰 Postres Tradicionales</h2>
+
+<button class="boton" onclick="toggle(this)">Arroz con Leche</button>
+<div class="contenido">
+<img src="arroz_leche.jpeg">
+
+<h3>Ingredientes</h3>
+<p>
+<b>Ingredientes principales:</b><br>
+• 1 taza de arroz<br>
+• 2 tazas de agua<br>
+• 1 litro de leche entera<br>
+• 1 lata de leche evaporada<br>
+• 1 rama grande de canela<br>
+• 3 clavos de olor<br>
+• 1 tira de cáscara de naranja (opcional)<br>
+• 1 pizca de sal<br><br>
+
+<b>Para endulzar:</b><br>
+• 1 taza de azúcar blanca (ajustar al gusto)<br>
+• 1 cucharadita de esencia de vainilla<br><br>
+
+<b>Para decorar (opcional):</b><br>
+• Canela en polvo<br>
+• Pasas
+</p>
+
+<h3>Preparación</h3>
+<p>
+<b>Preparación inicial:</b><br><br>
+
+1. Lavar bien el arroz con agua fría hasta que el agua salga clara.<br><br>
+
+2. Colocar el arroz en una olla junto con las 2 tazas de agua, la rama de canela, los clavos de olor, la cáscara de naranja y la pizca de sal.<br><br>
+
+3. Cocinar a fuego medio hasta que el arroz esté suave y el agua se haya absorbido casi por completo.<br><br>
+
+<b>Incorporación de la leche:</b><br><br>
+
+4. Retirar la cáscara de naranja y los clavos de olor.<br><br>
+
+5. Agregar la leche entera y la leche evaporada al arroz cocido, mezclando suavemente.<br><br>
+
+6. Cocinar a fuego bajo durante 20 a 25 minutos, removiendo constantemente para evitar que se pegue o se queme.<br><br>
+
+<b>Endulzado y finalización:</b><br><br>
+
+7. Añadir el azúcar poco a poco, probando el dulzor hasta alcanzar el sabor deseado.<br><br>
+
+8. Incorporar la esencia de vainilla y mezclar bien.<br><br>
+
+9. Continuar la cocción hasta obtener una textura cremosa y espesa, sin dejar de remover.<br><br>
+
+10. Retirar del fuego y dejar reposar durante 10 minutos para que tome más consistencia.<br><br>
+
+<b>Presentación:</b><br><br>
+
+11. Servir caliente o frío, según preferencia.<br><br>
+
+12. Espolvorear canela en polvo y decorar con pasas al gusto antes de servir.
+</p>
+</div>
+
+<button class="boton" onclick="toggle(this)">Higos con Queso</button>
+<div class="contenido">
+<img src="higos_queso.jpeg">
+
+<h3>Ingredientes</h3>
+<p>
+<b>Ingredientes principales:</b><br>
+• 20 higos frescos o secos<br>
+• 1 panela grande (aprox. 500 g)<br>
+• 3 tazas de agua<br>
+• 2 ramas de canela<br>
+• 3 clavos de olor<br>
+• 1 tira de cáscara de naranja (opcional)<br><br>
+
+<b>Para acompañar:</b><br>
+• 500 g de queso fresco ecuatoriano (queso serrano o costeño)<br><br>
+
+<b>Opcional para mejorar el sabor:</b><br>
+• 1 cucharadita de esencia de vainilla<br>
+• 1 pizca de sal
+</p>
+
+<h3>Preparación</h3>
+<p>
+<b>Preparación de los higos:</b><br><br>
+
+1. Lavar bien los higos con abundante agua.<br><br>
+
+2. Realizar un pequeño corte en forma de cruz en la base de cada higo para que absorban mejor el almíbar durante la cocción.<br><br>
+
+3. Colocar los higos en una olla grande junto con el agua, la panela en trozos, las ramas de canela, los clavos de olor y la cáscara de naranja.<br><br>
+
+<b>Cocción:</b><br><br>
+
+4. Cocinar a fuego medio hasta que la panela se derrita por completo, removiendo ocasionalmente.<br><br>
+
+5. Una vez disuelta la panela, bajar el fuego y dejar cocinar lentamente durante 45 a 60 minutos.<br><br>
+
+6. Remover cada cierto tiempo para evitar que los higos se peguen o se quemen.<br><br>
+
+7. Durante la cocción, los higos se ablandarán y el líquido se convertirá en un almíbar espeso y oscuro.<br><br>
+
+<b>Finalización:</b><br><br>
+
+8. Añadir la esencia de vainilla y una pizca de sal para realzar el sabor.<br><br>
+
+9. Retirar las ramas de canela, los clavos de olor y la cáscara de naranja.<br><br>
+
+10. Dejar reposar los higos dentro del almíbar por al menos 15 minutos antes de servir.<br><br>
+
+<b>Presentación:</b><br><br>
+
+11. Cortar el queso fresco en rodajas o cubos medianos.<br><br>
+
+12. Servir los higos calientes o tibios acompañados del almíbar y las porciones de queso fresco.<br><br>
+
+13. Este postre tradicional se puede servir como plato principal dulce o como acompañamiento.
+</p>
+</div>
+<button class="boton" onclick="toggle(this)">Flan de Leche</button>
+<div class="contenido">
+<img src="flan_leche.jpeg">
+
+<h3>Ingredientes</h3>
+<p>
+<b>Para el caramelo:</b><br>
+• 1 taza de azúcar blanca<br>
+• 2 cucharadas de agua<br><br>
+
+<b>Para el flan:</b><br>
+• 1 litro de leche entera<br>
+• 6 huevos grandes<br>
+• 1 lata de leche condensada (opcional, para mayor dulzor)<br>
+• 1 taza de azúcar (si no se usa leche condensada)<br>
+• 1 cucharadita de esencia de vainilla<br>
+• 1 pizca de sal
+</p>
+
+<h3>Preparación</h3>
+<p>
+<b>Preparación del caramelo:</b><br><br>
+
+1. Colocar el azúcar y el agua en una olla pequeña a fuego medio.<br><br>
+
+2. Dejar cocinar sin revolver hasta que el azúcar se derrita y tome un color dorado oscuro.<br><br>
+
+3. Retirar del fuego inmediatamente para evitar que se queme.<br><br>
+
+4. Verter el caramelo caliente en el molde donde se preparará el flan, cubriendo bien el fondo y los bordes.<br><br>
+
+<b>Preparación del flan:</b><br><br>
+
+5. En un recipiente grande, batir ligeramente los huevos sin espumar demasiado.<br><br>
+
+6. Añadir la leche, la leche condensada (o el azúcar), la vainilla y la pizca de sal.<br><br>
+
+7. Mezclar suavemente hasta integrar todos los ingredientes.<br><br>
+
+8. Colar la mezcla para obtener un flan más fino y sin burbujas.<br><br>
+
+<b>Cocción:</b><br><br>
+
+9. Verter la mezcla en el molde acaramelado.<br><br>
+
+10. Colocar el molde dentro de una bandeja con agua caliente para cocinar a baño María.<br><br>
+
+11. Hornear a 180 °C durante aproximadamente 60 minutos, o hasta que al introducir un palillo salga limpio.<br><br>
+
+<b>Enfriado y presentación:</b><br><br>
+
+12. Retirar del horno y dejar enfriar a temperatura ambiente.<br><br>
+
+13. Refrigerar por al menos 4 horas antes de desmoldar.<br><br>
+
+14. Pasar un cuchillo por los bordes del molde y voltear cuidadosamente sobre un plato.<br><br>
+
+15. Servir frío, decorando con caramelo líquido.
+</p>
+</div>
+
+<button class="boton" onclick="toggle(this)">Cheesecake de Oreo</button>
+<div class="contenido">
+<img src="cheesecake_oreo.jpeg">
+
+<h3>Ingredientes</h3>
+<p>
+<b>Para la base:</b><br>
+• 2 paquetes de galletas Oreo (aprox. 300 g)<br>
+• 100 g de mantequilla sin sal, derretida<br><br>
+
+<b>Para el relleno:</b><br>
+• 500 g de queso crema a temperatura ambiente<br>
+• 1 lata de leche condensada (395 g)<br>
+• 1 taza de crema de leche<br>
+• 3 huevos grandes<br>
+• 1 cucharadita de esencia de vainilla<br>
+• 1 pizca de sal<br><br>
+
+<b>Para la decoración:</b><br>
+• Galletas Oreo adicionales<br>
+• Crema batida (opcional)<br>
+• Salsa de chocolate (opcional)
+</p>
+
+<h3>Preparación</h3>
+<p>
+<b>Preparación de la base:</b><br><br>
+
+1. Triturar las galletas Oreo hasta obtener una textura fina.<br><br>
+
+2. Mezclar las galletas trituradas con la mantequilla derretida hasta formar una masa húmeda.<br><br>
+
+3. Colocar la mezcla en un molde desmontable y presionar bien para cubrir el fondo.<br><br>
+
+4. Refrigerar la base durante 20 minutos para que se endurezca.<br><br>
+
+<b>Preparación del relleno:</b><br><br>
+
+5. En un recipiente grande, batir el queso crema hasta que esté suave y sin grumos.<br><br>
+
+6. Añadir la leche condensada poco a poco y continuar mezclando.<br><br>
+
+7. Incorporar la crema de leche, la vainilla y la pizca de sal.<br><br>
+
+8. Agregar los huevos uno por uno, mezclando suavemente para no incorporar aire.<br><br>
+
+<b>Horneado:</b><br><br>
+
+9. Verter la mezcla sobre la base de galletas.<br><br>
+
+10. Hornear a 170 °C durante 50 a 60 minutos, hasta que el centro esté firme pero ligeramente cremoso.<br><br>
+
+11. Apagar el horno y dejar el cheesecake dentro con la puerta entreabierta por 30 minutos.<br><br>
+
+<b>Enfriado y decoración:</b><br><br>
+
+12. Retirar del horno y dejar enfriar completamente a temperatura ambiente.<br><br>
+
+13. Refrigerar por mínimo 4 horas antes de desmoldar.<br><br>
+
+14. Decorar con galletas Oreo partidas, crema batida y salsa de chocolate.<br><br>
+
+15. Servir bien frío y disfrutar.
+</p>
+</div>
+<button class="boton" onclick="toggle(this)">Cheesecake de Maracuyá</button>
+<div class="contenido">
+<img src="cheesecake_maracuya.jpeg">
+
+<h3>Ingredientes</h3>
+<p>
+<b>Para la base:</b><br>
+• 200 g de galletas dulces (tipo María)<br>
+• 100 g de mantequilla derretida<br><br>
+
+<b>Para el relleno:</b><br>
+• 400 g de queso crema<br>
+• 1 lata de leche condensada<br>
+• 1 taza de pulpa de maracuyá<br>
+• 1 sobre de gelatina sin sabor<br>
+• ½ taza de agua<br>
+• 1 cucharadita de esencia de vainilla<br><br>
+
+<b>Para la cobertura:</b><br>
+• ½ taza de pulpa de maracuyá<br>
+• 2 cucharadas de azúcar<br>
+• 1 cucharadita de maicena
+</p>
+
+<h3>Preparación</h3>
+<p>
+1. Triturar las galletas hasta que queden como polvo fino. Mezclarlas con la mantequilla derretida hasta formar una masa húmeda.<br><br>
+
+2. Colocar esta mezcla en el fondo de un molde desmontable y presionar bien con una cuchara. Refrigerar por 20 minutos.<br><br>
+
+3. Hidratar la gelatina sin sabor en el agua y luego calentarla ligeramente hasta que se disuelva por completo.<br><br>
+
+4. En un recipiente grande, batir el queso crema hasta que esté suave y sin grumos.<br><br>
+
+5. Agregar la leche condensada poco a poco, luego la pulpa de maracuyá y la vainilla. Mezclar bien.<br><br>
+
+6. Incorporar la gelatina disuelta y mezclar nuevamente hasta integrar todo.<br><br>
+
+7. Verter la mezcla sobre la base de galleta y llevar al refrigerador por al menos 4 horas hasta que esté firme.<br><br>
+
+8. Para la cobertura, cocinar la pulpa de maracuyá con el azúcar y la maicena a fuego bajo hasta espesar.<br><br>
+
+9. Dejar enfriar la salsa y colocarla sobre el cheesecake ya firme.<br><br>
+
+10. Refrigerar 30 minutos más y servir bien frío.
+</p>
+</div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-info">
+      <h3>Sabores Lo Nuestro</h3>
+      <p>Proyecto académico sobre gastronomía tradicional ecuatoriana.</p>
+      <p>Guayaquil – Ecuador</p>
+      <p>📍 Dirección: Av. Ejemplo #123, Ciudad, Ecuador</p>
+      <p>📞 Teléfono: +593 9XX XXX XXX</p>
+      <p>✉️ Correo: contacto@saboreslonuestro.com</p>
+    </div>
+
+    <div class="footer-redes">
+      <h3>Síguenos</h3>
+      <a href="#" target="_blank">Facebook</a> |
+      <a href="#" target="_blank">Instagram</a> |
+      <a href="#" target="_blank">TikTok</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Sabores Lo Nuestro. Todos los derechos reservados.</p>
+  </div>
+</footer>
+</body>
+</html>
